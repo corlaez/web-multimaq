@@ -373,6 +373,39 @@ a.top-bar__item:hover {
   color: var(--color-text-light);
 }
 
+/* ---------- Equipos Gallery ---------- */
+/* Flexbox instead of grid so incomplete rows center themselves
+   (15 items: any column count leaves a partial last row, which
+   should read as intentional, not broken). */
+.card-grid--equipos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.card-grid--equipos .card {
+  flex: 0 1 250px;
+  max-width: 290px;
+}
+
+.card-grid--equipos .card__img {
+  aspect-ratio: 4 / 3;
+  background: #fff; /* transparent PNGs (e.g. compresora) sit on white, not the gray placeholder */
+}
+
+.card-grid--equipos .card__title {
+  padding: 0.85rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.01em;
+  min-height: 3.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* ---------- Contact Grid ---------- */
 .contact-grid {
   display: grid;
@@ -623,5 +656,10 @@ a.top-bar__item:hover {
 
   .card-grid {
     grid-template-columns: 1fr;
+  }
+
+  .card-grid--equipos .card {
+    flex: 1 1 100%;
+    max-width: 420px;
   }
 }
