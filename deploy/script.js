@@ -57,46 +57,45 @@
       statusEl.innerHTML = html;
     }
 
-    contactForm.addEventListener("submit", function (e) {
+    contactForm.addEventListener("submit", async (e) => {
       e.preventDefault();
 
-      const accessKey = contactForm.querySelector('input[name="access_key"]').value;
-      if (!accessKey || accessKey === "1027735e-f954-43a7-9d02-b0d9272b55c9") {
+      const formData = new FormData(contactForm);
+      if (!formData.get("access_key")) {
         showStatus("error", "El formulario a&uacute;n no est&aacute; configurado (falta la clave de Web3Forms).");
         return;
       }
 
-      const data = Object.fromEntries(new FormData(contactForm).entries());
-      submitBtn.disabled = true;
+      const originalText = submitBtn.textContent;
       submitBtn.textContent = "Enviando\u2026";
+      submitBtn.disabled = true;
       statusEl.hidden = true;
 
       const controller = new AbortController();
       const timeout = setTimeout(() => controller.abort(), 15000);
 
-      fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(data),
-        signal: controller.signal
-      })
-        .then((res) => res.json())
-        .then((result) => {
-          if (result.success) {
-            showStatus("success", "&iexcl;Mensaje enviado! Te responderemos pronto. Si es urgente, escr&iacute;benos por <a href=\"https://wa.me/51943510954\">WhatsApp</a>.");
-            contactForm.reset();
-          } else {
-            throw new Error(result.message || "Error desconocido");
-          }
-        })
-        .catch(() => {
-          showStatus("error", "No se pudo enviar el mensaje. Int&eacute;ntalo de nuevo o cont&aacute;ctanos por <a href=\"https://wa.me/51943510954\">WhatsApp</a> o <a href=\"mailto:ventas@multimaqperu.com\">correo</a>.");
-        })
-        .finally(() => {
-          clearTimeout(timeout);
-          submitBtn.disabled = false;
-          submitBtn.textContent = "Enviar mensaje";
+      try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: formData,
+          signal: controller.signal
         });
+
+        const data = await response.json();
+
+        if (response.ok && data.success) {
+          showStatus("success", "&iexcl;Mensaje enviado! Te responderemos pronto. Si es urgente, escr&iacute;benos por <a href=\"https://wa.me/51943510954\">WhatsApp</a>.");
+          contactForm.reset();
+        } else {
+          showStatus("error", "Error: " + (data.message || "int&eacute;ntalo de nuevo m&aacute;s tarde."));
+        }
+      } catch (error) {
+        showStatus("error", "No se pudo enviar el mensaje. Int&eacute;ntalo de nuevo o cont&aacute;ctanos por <a href=\"https://wa.me/51943510954\">WhatsApp</a> o <a href=\"mailto:ventas@multimaqperu.com\">correo</a>.");
+      } finally {
+        clearTimeout(timeout);
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+      }
     });
   }
 

@@ -324,25 +324,27 @@ Nuestra línea de partes y componentes (attachment) compiten con las  mejores ma
             <input type="hidden" name="from_name" value="Web de MultiMAQ Peru">
             <!-- No-JS fallback: send user back to the site after submitting -->
             <input type="hidden" name="redirect_to" value="https://multimaqperu.com/#contacto">
+            <!-- Honeypot: hidden from humans; if filled in, Web3Forms rejects it as spam -->
+            <input type="text" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
             <div class="form-group">
               <label for="name">Nombre completo <span class="required" aria-hidden="true">*</span></label>
-              <input type="text" id="name" name="Nombre" required>
+              <input type="text" id="name" name="name" required>
             </div>
 
             <div class="form-group">
               <label for="email">Correo electr&oacute;nico <span class="required" aria-hidden="true">*</span></label>
-              <input type="email" id="email" name="Correo" required>
+              <input type="email" id="email" name="email" required>
             </div>
 
             <div class="form-group">
               <label for="phone">Tel&eacute;fono</label>
-              <input type="tel" id="phone" name="Telefono">
+              <input type="tel" id="phone" name="phone">
             </div>
 
             <div class="form-group">
               <label for="message">Mensaje <span class="required" aria-hidden="true">*</span></label>
-              <textarea id="message" name="Mensaje" rows="5" required></textarea>
+              <textarea id="message" name="message" rows="5" required></textarea>
             </div>
 
             <p class="form-note"><span class="required" aria-hidden="true">*</span> Campos obligatorios</p>

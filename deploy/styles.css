@@ -483,6 +483,15 @@ a.top-bar__item:hover {
   color: var(--color-primary);
 }
 
+/* Honeypot field: hidden from human visitors */
+.hp-field {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
 .form-note {
   font-size: 0.8rem;
   color: #777;
