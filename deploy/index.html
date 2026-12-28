@@ -45,8 +45,7 @@
           <li><a href="/" class="nav__link">Inicio</a></li>
           <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
           <li><a href="#maquinaria" class="nav__link">Cat&Aacute;logo</a></li>
-          <!-- <li><a href="#contacto" class="nav__link nav__link--cta">Contacto</a></li> -->
-          <li><a href="https://wa.me/51943510954?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20equipos" class="nav__link nav__link--cta">Contacto</a></li>
+          <li><a href="#contacto" class="nav__link nav__link--cta">Contacto</a></li>
         </ul>
       </nav>
     </div>
@@ -293,7 +292,7 @@ Nuestra línea de partes y componentes (attachment) compiten con las  mejores ma
     </section> -->
 
     <!-- ========== CONTACTO ========== -->
-    <!-- <section class="section" id="contacto">
+    <section class="section" id="contacto">
       <div class="container">
         <h2 class="section__title">Contacto</h2>
         <div class="contact-grid">
@@ -324,12 +323,12 @@ Nuestra línea de partes y componentes (attachment) compiten con las  mejores ma
             <input type="hidden" name="_next" value="https://multimaqperu.com/#contacto">
 
             <div class="form-group">
-              <label for="name">Nombre completo</label>
+              <label for="name">Nombre completo <span class="required" aria-hidden="true">*</span></label>
               <input type="text" id="name" name="nombre" required>
             </div>
 
             <div class="form-group">
-              <label for="email">Correo electr&oacute;nico</label>
+              <label for="email">Correo electr&oacute;nico <span class="required" aria-hidden="true">*</span></label>
               <input type="email" id="email" name="email" required>
             </div>
 
@@ -339,16 +338,18 @@ Nuestra línea de partes y componentes (attachment) compiten con las  mejores ma
             </div>
 
             <div class="form-group">
-              <label for="message">Mensaje</label>
+              <label for="message">Mensaje <span class="required" aria-hidden="true">*</span></label>
               <textarea id="message" name="mensaje" rows="5" required></textarea>
             </div>
+
+            <p class="form-note"><span class="required" aria-hidden="true">*</span> Campos obligatorios</p>
 
             <button type="submit" class="btn btn--primary btn--full">Enviar mensaje</button>
           </form>
 
         </div>
       </div>
-    </section> -->
+    </section>
 
   </main>
 
@@ -391,8 +392,7 @@ Nuestra línea de partes y componentes (attachment) compiten con las  mejores ma
       <div class="container">
         <p>Derechos reservados</p>
       </div>
-    </div>
-  <!-- </footer> -->
+  </footer>
 
   <!-- ========== WHATSAPP FLOAT ========== -->
   <a href="https://wa.me/51943510954?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20equipos" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">

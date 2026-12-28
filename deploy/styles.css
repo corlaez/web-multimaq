@@ -479,6 +479,16 @@ a.top-bar__item:hover {
   resize: vertical;
 }
 
+.required {
+  color: var(--color-primary);
+}
+
+.form-note {
+  font-size: 0.8rem;
+  color: #777;
+  margin: 0;
+}
+
 /* ---------- Footer ---------- */
 .footer {
   background: var(--color-dark);
