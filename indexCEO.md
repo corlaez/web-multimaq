@@ -9,8 +9,8 @@
 
 | # | CEO-EDIT | Sugerencia | Actual | Propuesto | Estado |
 |---|---|---|---|---|---|
-| 1 | 0 · head | Title con wording confirmado ("nueva") | Maquinaria Pesada Usada y Seminueva en Perú \| MultiMAQ Perú | Maquinaria Nueva, Usada y Seminueva en Perú \| MultiMAQ Perú | ⏳ |
-| 2 | 0 · head | Meta description | Venta y alquiler de maquinaria pesada y equipos de construcción en Perú. | Venta y alquiler de maquinaria nueva, seminueva y usada en Lima y todo el Perú. Repuestos y attachments. | ⏳ |
+| 1 | 0 · head | Title con wording confirmado ("nueva") | Maquinaria Pesada Usada y Seminueva en Perú \| MultiMAQ Perú | Maquinaria Nueva, Usada y Seminueva en Perú \| MultiMAQ Perú | ✅ aplicado 2026-12-28 |
+| 2 | 0 · head | Meta description | Venta y alquiler de maquinaria pesada y equipos de construcción en Perú. | Venta y alquiler de maquinaria nueva, seminueva y usada en Lima y todo el Perú. Repuestos y attachments. | ✅ aplicado 2026-12-28 |
 | 3 | 2 · hero | H1 | Maquinaria pesada de clase mundial | Maquinaria nueva, seminueva y usada en el Perú | ⏳ |
 | 4 | 2 · hero | Subtítulo | venta y alquiler de equipos seminuevos para minería, construcción y agricultura. 24 años de experiencia respaldándote. | Venta y alquiler de maquinaria para minería, construcción y agricultura en Lima y todo el país, además de repuestos y attachments. 24 años de experiencia respaldándote. | ⏳ |
 | 5 | 2 · hero | "24 años" dinámico con JS | estático | calculado desde año de fundación | 🛑 en espera — no implementar |
@@ -22,7 +22,7 @@
 | 11 | 4 · catálogo | Sección "Attachments" (comentada) | comentada | reactivarla como referencia breve, o dejar comentada | ⏳ |
 | 12 | 4 · catálogo | Sección "Alquiler" (comentada) | comentada | reactivarla | ⏳ — "alquiler de maquinaria pesada Lima" es keyword valiosa |
 | 13 | 5 · contacto | sameAs: perfil personal vs empresa | LinkedIn personal | linkedin.com/company/… si existe página de empresa | ❓ |
-| 14 | 5 · contacto | Horario de atención | (sin dato) | `openingHours` en JSON-LD | ❓ — re-agregar cuando se confirme |
+| 14 | 5 · contacto | Horario de atención | (sin dato) | `openingHours` en JSON-LD: Mo-Fr 08:00-17:00 | ✅ aplicado 2026-12-28 |
 | 15 | 5 · contacto | Otras redes (Facebook/Instagram/TikTok) | (sin dato) | link visible + `sameAs` | ❓ |
 
 ---
