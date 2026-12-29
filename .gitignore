@@ -1,0 +1,8 @@
+# Herramientas locales de optimización de imágenes (no trackear, no desplegar)
+.imgtools/
+node_modules/
+
+# Artefactos temporales de auditoría/verificación
+.psi-*.json
+.live-check.html
+.audit-live.html
