@@ -4,7 +4,7 @@ self.addEventListener('install', (event) => {
 });
 
 // Bump this version whenever deployed content should invalidate old caches.
-const SITE_CACHE_VERSION = 'v4';
+const SITE_CACHE_VERSION = 'v3';
 const CACHE_NAME = `site-cache-${SITE_CACHE_VERSION}`;
 
 self.addEventListener('fetch', (event) => {
