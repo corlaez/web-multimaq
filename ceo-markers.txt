@@ -1,0 +1,19 @@
+CEO MARKERS — copiar/pegar en el buscador de deploy/index.html para navegar
+las secciones que el cliente puede editar (ver indexCEO.md para el detalle)
+
+CEO-EDIT:0
+CEO-EDIT:1
+CEO-EDIT:2
+CEO-EDIT:3
+CEO-EDIT:4
+CEO-EDIT:5
+CEO-EDIT:6
+
+LEYENDA
+CEO-EDIT:0  TITLE + META DESCRIPTION (head)
+CEO-EDIT:1  DATOS ESTRUCTURADOS JSON-LD (head) — verificar horario/redes
+CEO-EDIT:2  HERO — H1 y subtítulo
+CEO-EDIT:3  NOSOTROS — texto y lista de marcas
+CEO-EDIT:4  CATÁLOGO — título, intro y lista de equipos (15 ítems)
+CEO-EDIT:5  CONTACTO — datos de contacto
+CEO-EDIT:6  FOOTER — derechos reservados

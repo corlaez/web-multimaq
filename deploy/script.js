@@ -3,6 +3,12 @@
 (function () {
   "use strict";
 
+  /* ---- Footer copyright year (HTML carries a static fallback year for no-JS) ---- */
+  const copyrightYear = document.getElementById("copyright-year");
+  if (copyrightYear) {
+    copyrightYear.textContent = new Date().getFullYear();
+  }
+
   
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
