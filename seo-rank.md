@@ -52,9 +52,58 @@ Lo que NO entra (pendiente aprobación del cliente — ver indexCEO.md Tabla 1):
 | Contenido (15) | 6 | 9 |
 | **Total (100)** | **33 (D)** | **~79 (C+/B-)** |
 
-## POST-DEPLOY — ranking del nuevo estado en vivo
+## POST-DEPLOY — estado en vivo auditado 2026-12-29 ~04:40 UTC (commit 29372ea)
 
-_(pendiente: correr la misma auditoría después del push y pegar acá)_
+**Ranking post-deploy: 82/100 — grade B-**  (baseline 33 → **+49 puntos**, D → B-)
+
+Verificado en vivo: title/desc nuevos ✔, canonical ✔, robots sitemap corregido ✔,
+sitemap lastmod 2026-12-28 ✔, JSON-LD LocalBusiness completo (geo, address,
+openingHours Mo-Fr 08:00-17:00, sameAs, image) ✔, 7 OG + 4 Twitter tags ✔,
+og:image `maquinarias.jpg` HTTP 200 ✔, SW v3 ✔, 0 refs Bedrock ✔, 0 typos ✔,
+footer completo ✔, 24/24 imgs con alt ✔.
+
+| Categoría | Baseline | Proyectado | **Real post-deploy** | Δ |
+|---|---|---|---|---|
+| Rastreabilidad (20) | 7 | 18 | **19** | +12 |
+| On-page (25) | 9 | 16 | **17** | +8 |
+| Datos estructurados (15) | 0 | 15 | **15** | +15 |
+| Social (10) | 0 | 9 | **9** | +9 |
+| Técnica (15) | 11 | 12 | **12** | +1 |
+| Contenido (15) | 6 | 9 | **10** | +4 |
+| **Total (100)** | **33 (D)** | ~79 | **82 (B-)** | **+49** |
+
+Lo que frenó la nota máxima (todo pendiente de aprobación del cliente, no técnico):
+- H1 sigue "Maquinaria pesada de clase mundial" (on-page 17/25; con H1 nuevo → ~22).
+- ~242 palabras visibles (thin) y secciones Alquiler/Attachments comentadas (contenido 10/15).
+- og:image 600×400 en vez de 1200×630 (social 9/10).
+- Sin headers de seguridad HSTS/X-Frame/CSP (técnica 12/15 — esto SÍ es técnico, ver abajo).
+
+### Próximas tareas técnicas (sin aprobación de cliente)
+
+1. **Google Search Console + Bing Webmaster**: verificar dominio, enviar sitemap,
+   "Solicitar indexación" de la URL principal. (acción del usuario, ~15 min)
+2. **Headers de seguridad** (vía Cloudflare o render.yaml): HSTS,
+   X-Frame-Options, Referrer-Policy, Permissions-Policy, CSP básica.
+3. **og:image dedicada 1200×630** (asset de diseño; hoy se reutiliza maquinarias.jpg 600×400).
+4. **Rendimiento**: revisar peso de `hero-bg.png`, convertir imágenes del catálogo a
+   WebP, `preload` de la hero, subir `s-maxage` de assets estáticos (hoy 300s).
+5. **Google Business Profile** (ver abajo — la pieza clave para "salir como negocio").
+6. **Reseñas de Google + citas NAP consistentes** (directorios, redes) tras tener GBP.
+7. Tras indexación: validar con *Rich Results Test* de Google (LocalBusiness).
+
+### ¿Esto basta para "salir como negocio" (mapa / panel de conocimiento / local pack)?
+
+**No, todavía.** El JSON-LD hace que Google *entienda* que el sitio es un negocio
+local, pero para *aparecer* en mapa/local pack/panel de conocimiento falta:
+
+1. **Google Business Profile** (business.google.com) verificado — es el requisito
+   principal para el local pack y el panel de conocimiento. Categoría correcta,
+   horario Mo-Fr 08:00-17:00, fotos, dirección Av. Del Aire 529.
+2. **Reseñas de Google** — factor de ranking local decisivo; pedir a clientes reales.
+3. **Citas NAP consistentes** (mismo Nombre-Dirección-Teléfono en directorios y redes;
+   el `sameAs` de LinkedIn ya ayuda).
+4. Tiempo: indexación del sitio = días; GBP verificado = semanas; panel de
+   conocimiento = meses (consolidación de entidad).
 
 ---
 
