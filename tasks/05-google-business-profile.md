@@ -4,7 +4,9 @@
 **Time estimate:** 1–2 h activas + **espera de verificación 1–4 semanas** (el paso más lento de todo el plan → arrancarlo pronto)
 **Effort:** M
 **Depende de:** teléfono/correo accesibles para verificación; dirección real (Av. Del Aire 529) documentable
-**Aprobación de cliente:** datos de negocio ya confirmados (dirección, horario, phone). Solo la categoría/tipo de negocio pueden querer opinar → decisiones abajo.
+**Aprobación de cliente:** datos de negocio confirmados (dirección, horario, phone).
+Categoría y tipo de ubicación decididos 2026-12-29 (owner consultó al cliente).
+Pendiente: horario sábado.
 
 ## Contexto
 
@@ -31,11 +33,15 @@ NAP a mantener idéntico en todas partes (Name, Address, Phone):
 1. **Crear**: https://business.google.com → "Agregar calificación a tu negocio"
    (o gestionar si ya existe uno_claimed por alguien anterior — verificar primero
    buscando "MultiMAQ" en Maps).
-2. **Nombre exacto**: "MultiMAQ Perú" — NUNCA keyword-stuffing tipo "MultiMAQ Perú
-   | Maquinaria Usada Lima" (viola guidelines → riesgo de suspensión del perfil).
-3. **Categoría principal** (ver Decisions) + categorías secundarias sugeridas.
-4. **Tipo de ubicación**: storefront vs negocio de zona de servicio (ver Decisions).
-   Dirección: Av. Del Aire 529, La Victoria, Lima 15034 (pin en el mapa debe caer bien).
+2. ✅ **Nombre**: "MULTIMAQ PERU" (decidido 2026-12-29, ver Decisions). NUNCA
+   keyword-stuffing tipo "MULTIMAQ PERU | Maquinaria Usada Lima" (viola
+   guidelines → riesgo de suspensión del perfil).
+3. ✅ **Categoría** (decidido 2026-12-29): principal "Construction machine
+   dealer"; secundarias "Construction machine rental" + "Mining equipment"
+   (ver Decisions).
+4. ✅ **Tipo de ubicación** (decidido 2026-12-29): storefront + área de servicio
+   (cliente confirmó que ambos aplican). Dirección: Av. Del Aire 529, La
+   Victoria, Lima 15034 (pin en el mapa debe caer bien).
 5. **Contacto**: phone +51 943 510 954, website multimaqperu.com, email
    ventas@multimaqperu.com.
 6. **Horario**: Lunes–Viernes 08:00–17:00. (¿Sábado? — decisión pendiente con el
@@ -74,20 +80,27 @@ NAP a mantener idéntico en todas partes (Name, Address, Phone):
      credenciales en el password manager del negocio.
   3. Parche temporal: crear con Gmail propio → agregar al cliente como Owner →
      removerse después. Nunca dejarlo así como estado final.
-- **Categoría principal**: buscar en el autocomplete de GBP. Candidatas reales a
-  evaluar (la de mayor ingreso primero):
-  - "Construction equipment supplier" / proveedor de equipos de construcción
-  - "Equipment rental service" / servicio de alquiler de equipos
-  - "Machinery parts supplier" / proveedor de partes de maquinaria (para repuestos)
-  - Secundarias: las que apliquen de la lista (alquiler + repuestos + venta).
-  → Si venta > alquiler en ingresos, categoría principal = la de venta/supplier.
-  → Preguntar al cliente si tiene duda (afecta a qué búsquedas aparece).
-- **Storefront vs Service-area business (SAB)**:
-  - ¿Clientes pueden ir a Av. Del Aire 529 a ver/recoger maquinaria? → **Storefront**
-    (señales locales más fuertes, aparece en mapa con pin).
-  - ¿Solo atendes en obra / entrega? → **SAB** (esconde dirección, define área
-    Lima + provinces a servir). Menos confianza señalada.
-  → Con local propio en La Victoria, storefront casi seguro es lo correcto.
+- **Categoría principal (DECIDIDO 2026-12-29)**: **"Construction machine dealer"**
+  (venta = línea principal del negocio; elegida del autocomplete de GBP).
+  Secundarias agregadas por el owner:
+  - **"Construction machine rental"** → línea de alquiler ✓
+  - **"Mining equipment"** → minería ✓ (el sitio lista minería como sector
+    atendido y el catálogo incluye equipos mineros: camión fuera de carretera,
+    torre de iluminación, grupo electrógeno diésel).
+  Set de 3: enfocado y coherente con el posicionamiento "venta y alquiler".
+  - La categoría principal es de los factores más pesados del local pack
+    (junto a proximidad y reseñas) → "dealer" (venta) correcto si venta ≥ alquiler.
+  - Verificar en el resumen del perfil que las 3 categorías quedaron guardadas
+    con el string exacto seleccionado.
+  - Opcional futuro: si la línea de repuestos se formaliza (página propia),
+    evaluar agregar "Machinery parts supplier" como 4ª categoría.
+- **Storefront vs Service-area business (DECIDIDO 2026-12-29)**: el owner
+  consultó al cliente → **AMBOS aplican**. Configuración: storefront con
+  dirección física (Av. Del Aire 529, pin en el mapa) **+** área de servicio
+  definida (cobertura de entrega/obra). Lo mejor de ambos mundos: pin local
+  (señales de storefront, mejor confianza) + alcance de SAB. La verificación
+  queda atada a la dirección física → postcard sigue siendo el camino realista
+  (sin letrero, ver Riesgos).
 - **Nombre del perfil** (actualizado 2026-12-29, facts del owner): NO hay letrero
   físico por ahora y el logo más reciente dice solo **"MULTIMAQ"** (sin "Peru",
   sin tilde). Decisión recomendada: **"MULTIMAQ PERU"** (preferencia del cliente):
@@ -111,11 +124,64 @@ NAP a mantener idéntico en todas partes (Name, Address, Phone):
     review en horas–días. No es permanente como un dominio. Evitar churn
     (cambios frecuentes) y violaciones de guidelines que atraigan escrutinio.
 - **Horario sábado**: confirmar con cliente; si hay, reflejar en GBP y JSON-LD a la vez.
-- **Video vs postcard**: elegir video si está disponible (días vs semanas).
+- **Video vs postcard (2026-12-29)**: storefront confirmado y SIN letrero →
+  el video puede rechazarse; **postcard es el camino base** (5–14 días).
+  Elegir postcard al solicitar la verificación. Si el cliente coloca lona
+  antes (opción S/ 50–150), el video pasa a ser la vía rápida.
+
+## Contenido listo para pegar (GBP) — 2026-12-29
+
+### Descripción (campo "Description" — límite 750 caracteres; propuesta = 648)
+
+```text
+Empresa peruana especializada en la venta y alquiler de maquinaria nueva, seminueva y usada para los sectores de minería, construcción e industria. Contamos con excavadoras sobre orugas y neumáticos, rodillos, tractores, motoniveladoras, cargadores frontales, telehandlers, minicargadores, retroexcavadoras, camiones articulado y fuera de carretera, grupos electrógenos diésel, plataformas, compresoras y torres de iluminación. También proveemos repuestos y attachments como cucharones y martillos hidráulicos compatibles con las principales marcas de maquinaria pesada. Local en La Victoria, Lima, con cobertura de servicio en Lima y todo el Perú.
+```
+
+Cumple las reglas de descripción de GBP: sin teléfono/email/URL (esos campos
+existen aparte), sin mayúsculas sostenidas, sin precios ni promos, sin emoji.
+Todo el contenido está respaldado por el sitio (posicionamiento + catálogo +
+sectores atendidos).
+
+### Servicios (campo "Services" — pegar uno por uno)
+
+```text
+Venta de maquinaria nueva
+Venta de maquinaria seminueva
+Venta de maquinaria usada
+Alquiler de maquinaria pesada
+Venta de repuestos para maquinaria
+Venta de attachments (cucharones y martillos hidráulicos)
+```
+
+### Fotos (meta 10+ — disponibles 17)
+
+Subir desde `deploy/assets/img/`:
+- 15 de maquinaria: `equipos/a-excavadora-sobre-orugas.jpeg` … `equipos/o-torre-de-iluminacion.png`
+- `maquinarias.jpg` — equipo humano junto a maquinaria (buen fit para el slot
+  "team / around the office")
+- `logo.png` — slot de logo / foto de perfil
+
+Tips:
+- Batch inicial de 10+, luego 2–3 fotos nuevas cada 2–3 semanas (frescura =
+  señal de actividad que favorece el local pack).
+- Fotos propias de maquinaria trabajando en obra (si el cliente tiene) valen
+  más que las de catálogo a mediano plazo.
+- SIN letrero: evitar fotos de "fachada" que muestren un local sin identidad —
+  mejor maquinaria + equipo + logo hasta que exista lona/letrero.
+
+### Campos restantes
+- **Horario**: Lu–Vi 8:00–17:00. Sábado/domingo: dejar cerrado hasta confirmar
+  con cliente (si abre sábado → actualizar GBP y JSON-LD juntos).
+- **Atributos**: marcar solo los que apliquen de verdad (medios de pago:
+  confirmar con cliente; "envío/entrega" si GBP lo ofrece dado el service-area).
+- **Enlaces**: website https://multimaqperu.com + LinkedIn del mismo sameAs
+  del JSON-LD — opcional pero coherente.
+- **Verificación**: elegir POSTCARD al solicitarla (ver Riesgos). Alguien debe
+  estar en Av. Del Aire 529 para recibir el PIN (5–14 días).
 
 ## Acceptance criteria
 
-- [ ] Perfil verificado y público (aparece en Google Maps buscando "MultiMAQ Perú")
+- [ ] Perfil verificado y público (aparece en Google Maps buscando "MULTIMAQ PERU")
 - [ ] Categoría + secundarias correctas, horario Mo-Fr 08:00-17:00
 - [ ] NAP idéntico al sitio/JSON-LD (nombre, dirección, phone)
 - [ ] 10+ fotos subidas, descripción y servicios completos
@@ -144,10 +210,9 @@ NAP a mantener idéntico en todas partes (Name, Address, Phone):
   Alternativas:
   1. **Postcard PIN** a Av. Del Aire 529 (funciona sin letrero; 5–14 días; alguien
      debe estar en la dirección para leer el código).
-  2. Si NO hay atención walk-in en esa dirección → considerar **service-area
-     business** (esconde dirección, define Lima como área; verificación más
-     simple, sin requisito de letrero) — local pack más débil que storefront.
-     DECIDIR CON CLIENTE: ¿reciben clientes en el local o solo atención en obra/entrega?
+  2. RESUELTO (2026-12-29): el cliente confirmó que **ambos aplican** →
+     storefront + área de servicio. La verificación se ata a la dirección
+     física; sin letrero, el postcard (ítem 1) sigue siendo el camino base.
   3. Opcional (gasto cliente ~S/ 50–150): lona/letrero básico con logo +
      "MULTIMAQ PERU" → verificación por video trivial + confianza local futura.
      Decisión del cliente, no bloquea la tarea.
