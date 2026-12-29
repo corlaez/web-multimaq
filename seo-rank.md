@@ -117,6 +117,21 @@ local, pero para *aparecer* en mapa/local pack/panel de conocimiento falta:
 
 ---
 
+## PERFORMANCE — imágenes del catálogo (2026-12-29, task 04)
+
+- **Catálogo equipos:** 3623.7 KB → **449.3 KB (−88%)** en WebP q80 (meta ≤1.4MB).
+- **Total `deploy/assets/img`:** 4447.6 KB → 695.1 KB (−84%).
+- QA objetivo (diff de píxeles vs originales): 0.42–2.21/255 → sin pérdida visible.
+- Originales respaldados fuera del deploy en `originals/` (orden del owner).
+- Live verificado: `.webp` → `200 image/webp`; URLs viejas = solo caché edge de
+  Cloudflare (TTL 5 min), origin 404.
+- **PSI mobile:** API bloqueada (quota anónima 429) → medición manual pendiente
+  (pagespeed.google.com). Técnica 12/15 podría subir a 13/15 al confirmar mejora
+  de peso/CWV — el score NO se toca hasta medir.
+- Pendiente además: Cloudflare Cache Rule para `/assets/*` (owner).
+
+---
+
 ## Cómo se mide (rúbrica)
 
 - **Rastreabilidad (20):** robots+sitemap, canonical, indexación, redirects, HTTPS.

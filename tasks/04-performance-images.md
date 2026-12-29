@@ -68,16 +68,57 @@ que scrollea el catálogo. LCP/mejora de Mobile PageSpeed.
 
 ## Acceptance criteria
 
-- [ ] 15 archivos `.webp` en `deploy/assets/img/equipos/`, jpg/png viejos borrados
-- [ ] index.html: 15 src actualizados, 0 referencias rotas (revisar consola del browser)
-- [ ] Peso catálogo: ~3.6MB → ≤1.4MB (`du -sh` antes/después)
-- [ ] hero-bg.png resuelto (borrado o decision documentada)
-- [ ] Cloudflare Cache Rule activa para /assets/*
-- [ ] PageSpeed mobile mejora (anotar antes/después en seo-rank.md)
-- [ ] Deploy live verificado (imágenes cargan en producción)
+- [x] 15 archivos `.webp` en `deploy/assets/img/equipos/`, jpg/png viejos movidos a `originals/` (2026-12-29)
+- [x] index.html: 15 src actualizados (+ `maquinarias.webp` visible), 0 refs rotas — verificado local y live (2026-12-29)
+- [x] Peso catálogo: 3623.7 KB → **449.3 KB (−88%)** — meta ≤1.4MB superada con margen
+- [x] hero-bg.png resuelto → movido a `originals/` (opción A modificada: backup del owner, no borrado del repo; NO se re-despliega)
+- [ ] Cloudflare Cache Rule activa para /assets/* — **pendiente (dashboard del owner)**
+- [ ] PageSpeed mobile mejora — **pendiente**: API PSI dio 429 (quota anónima agotada); medir manual en pagespeed.google.com y anotar antes/después en seo-rank.md
+- [x] Deploy live verificado (2026-12-29): 16 refs `.webp` live, `200 image/webp`; URLs viejas = solo caché edge de CF (TTL 5 min), origin 404
 
 ## Notas
 
 - No tocar `logo.png` ni `favicon.ico` (pequeños, ya optimizados por uso).
 - Si se agrega una imagen nueva al catálogo en el futuro: WebP desde el origen,
   ≤200KB, con alt descriptivo en español (marca + modelo + condición).
+
+---
+
+## Ejecución — 2026-12-29 (lado repo: completo)
+
+**Política `originals/` (orden del owner):** todas las imágenes originales se
+movieron fuera de `deploy/` con `git mv` (historial preservado) a `originals/`;
+en `deploy/` solo viven las versiones optimizadas. Sirve de backup y fuente de
+regeneración. Detalle en `originals/README.md`.
+
+**Herramienta:** `sharp` (Node) en `.imgtools/` (gitignoreado). Scripts:
+`.imgtools/optimize.cjs` (conversión) y `.imgtools/qa.cjs` (QA de píxeles).
+Regenerar: `node .imgtools/optimize.cjs`.
+
+**Parámetros aplicados:**
+- 15 imágenes de equipos → WebP q80 effort 6, máx 1200px de ancho sin ampliar.
+- `maquinarias.jpg` (dual): JPG q82 mozjpeg (og:image/twitter:image deben ser
+  JPG/PNG) + `maquinarias.webp` para el `<img>` visible (opción del step 6: hecha).
+- `logo.png`, `pwa-icon-192/512.png`: solo lossless, se conserva `min(original,
+  optimizado)` — desviación menor de la nota "no tocar logo": no re-codifica con
+  pérdida y nunca queda peor que el original. (logo 6.7→3.4 KB, pwa-512 31→14.5 KB.)
+- Dead assets (`hero-bg.png`, `oldlogo.png`, `old-logo-footer.png`): solo en
+  `originals/`, NO se re-despliegan.
+- `favicon.ico`: intacto en deploy + copia de respaldo en `originals/`.
+
+**QA:** inspección visual no disponible en este entorno (el modelo no admite
+imágenes) → QA objetivo por diferencia de píxeles contra el original
+redimensionado igual: mean|diff| 0.42–2.21/255 en 4 muestras extremas → **OK**.
+Pendiente: vistazo humano rápido al catálogo en el browser.
+
+**SW:** sin bump a v4 (decisión): no hay lista de precache, las URLs renombradas
+se re-piden solas y las entradas huérfanas de caché son inofensivas.
+
+**Resultado:** catálogo 3623.7 → 449.3 KB (−88%); total `deploy/assets/img`
+4447.6 → 695.1 KB (−84%). Live: `.webp` → `200 image/webp`; las URLs viejas
+responden 200 solo por caché edge de Cloudflare (s-maxage=300, expira sola en
+≤5 min; el origin devuelve 404 — probado con URL de case distinto).
+Opcional: purgar caché de CF desde el dashboard.
+
+**Pendiente (dueño):** Cloudflare Cache Rule `/assets/*` (step 7) + medición
+manual PSI antes/después (steps 1 y 9 — la API anónima dio 429).

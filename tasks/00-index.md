@@ -8,7 +8,7 @@ Todas las tareas son ejecutables por el owner sin tocar copy visible del sitio
 | 01 | [Search Console + Bing](01-search-console-bing.md) | $0 | 30–45 min | **S** | **8** | — | ✅ 2026-12-29 |
 | 02 | [Security headers](02-security-headers.md) | $0 | 1–2 h | **S** | 1 | acceso Cloudflare | ⬜ |
 | 03 | [og:image 1200×630](03-og-image.md) | $0–75 | 30–60 min | **S** | 2 | asset de imagen | ⬜ |
-| 04 | [Performance: WebP + cache](04-performance-images.md) | $0 | 2–3 h | **M** | **7** | — | ⬜ |
+| 04 | [Performance: WebP + cache](04-performance-images.md) | $0 | 2–3 h | **M** | **7** | — | 🔄 2026-12-29 WebP live; falta CF rule + PSI |
 | 05 | [Google Business Profile](05-google-business-profile.md) | $0 | 1–2 h + espera 1–4 sem | **M** | **10** | teléfono/correo verificación | 🔄 esperando verificación |
 | 06 | [Reseñas + citas NAP](06-reviews-citations.md) | $0 | 1–2 h + ongoing | **S** | **9** | tarea 05 | ⬜ |
 | 07 | [Validación rich results](07-rich-results-validation.md) | $0 | 15–30 min | **S** | 3 | — (mejor tras 01) | 🔄 AC 1–2 ✅ · AC 4 post-indexación |
