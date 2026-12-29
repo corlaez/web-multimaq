@@ -8,6 +8,12 @@
 Categoría y tipo de ubicación decididos 2026-12-29 (owner consultó al cliente).
 Pendiente: horario sábado.
 
+**Estado 2026-12-29:** 🔄 **en espera** — perfil creado (nombre, categorías,
+storefront + área de servicio) y verificación solicitada. Si es postcard: 5–14
+días; alguien debe estar en Av. Del Aire 529 (L–V) para leer el PIN. Al
+verificar → completar fotos/servicios con la sección "Contenido listo para
+pegar" de abajo → destrabar tarea 06 (reseñas + citas).
+
 ## Contexto
 
 **Por qué esta es la tarea más importante para "salir como negocio":** el JSON-LD

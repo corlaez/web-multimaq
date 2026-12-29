@@ -59,8 +59,9 @@ Estado actual del JSON-LD (verificado en live 2026-12-29):
 
 ## Acceptance criteria
 
-- [ ] Rich Results Test: LocalBusiness detectado, 0 errors (captura/fecha enseo-rank.md)
-- [ ] validator.schema.org: 0 errors (warnings opcionales ok)
+- [x] Rich Results Test: LocalBusiness detectado, 0 errors (ejecutado por el
+      owner 2026-12-29; captura/advertencias exactas pendientes de anotar)
+- [x] validator.schema.org: 0 errors (warnings opcionales ok — owner 2026-12-29)
 - [ ] Rutina de re-validación escrita en el flujo de trabajo (este doc basta)
 - [ ] Post-indexación: confirmar en GSC que la URL está indexada sin problemas de
       structured data

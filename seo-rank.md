@@ -107,6 +107,16 @@ local, pero para *aparecer* en mapa/local pack/panel de conocimiento falta:
 
 ---
 
+## VALIDACIONES — structured data (2026-12-29)
+
+- **Rich Results Test** (URL live) + **validator.schema.org**: ejecutados por el
+  owner → AC 1–2 de la tarea 07 cumplidos (LocalBusiness detectado, 0 errors
+  según reporte; detalles/advertencias exactas: por anotar).
+- **Pendiente**: AC 4 — re-check en GSC post-indexación (~1–2 semanas tras la
+  tarea 01) y captura en esta sección.
+
+---
+
 ## Cómo se mide (rúbrica)
 
 - **Rastreabilidad (20):** robots+sitemap, canonical, indexación, redirects, HTTPS.
