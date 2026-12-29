@@ -166,7 +166,7 @@ a.top-bar__item:hover {
 
 .nav__link--cta {
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-dark); /* AAA 7.18:1 sobre dorado (blanco: 2.38:1) */
 }
 
 .nav__link--cta:hover {
@@ -218,9 +218,11 @@ a.top-bar__item:hover {
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 
+/* AAA (WCAG 1.4.6): texto oscuro sobre dorado = 7.18:1 (blanco daba 2.38:1).
+   Orden del owner 2026-12-29: todos los botones amarillos con este mismo estilo. */
 .btn--primary {
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-dark);
   border-color: var(--color-primary);
 }
 
