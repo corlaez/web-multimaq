@@ -229,6 +229,7 @@ a.top-bar__item:hover {
 .btn--primary:hover {
   background: var(--color-primary-dark);
   border-color: var(--color-primary-dark);
+  color: #fff; /* mismo hover que .nav__link--cta — preferencia explícita del owner 2026-12-29 */
 }
 
 .btn--outline {
