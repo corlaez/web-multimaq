@@ -1,4 +1,4 @@
-/* MultiMAQ Peru — Minimal JS */
+/* MULTIMAQ PERU — Minimal JS */
 
 (function () {
   "use strict";
