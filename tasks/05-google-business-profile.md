@@ -20,7 +20,8 @@ NAP a mantener idéntico en todas partes (Name, Address, Phone):
   NAP idéntico web ↔ GBP.
 - Razón social (SUNAT/RUC — solo para verificación y contextos legales/formales,
   NO para el nombre del perfil): **MULTIMAQ PERU SAC**
-- Dirección: **Av. Del Aire 529, La Victoria, Lima**
+- Dirección: **Av. Del Aire 529, La Victoria, Lima 15034** (código postal ya
+  declarado en el JSON-LD como `postalCode`; usar el mismo en GBP)
 - Teléfono: **+51 943 510 954**
 - Web: **https://multimaqperu.com**
 - Horario: **Mo-Fr 08:00-17:00** (ya está en el JSON-LD como `openingHours`)
@@ -34,7 +35,7 @@ NAP a mantener idéntico en todas partes (Name, Address, Phone):
    | Maquinaria Usada Lima" (viola guidelines → riesgo de suspensión del perfil).
 3. **Categoría principal** (ver Decisions) + categorías secundarias sugeridas.
 4. **Tipo de ubicación**: storefront vs negocio de zona de servicio (ver Decisions).
-   Dirección: Av. Del Aire 529, La Victoria, Lima (pin en el mapa debe caer bien).
+   Dirección: Av. Del Aire 529, La Victoria, Lima 15034 (pin en el mapa debe caer bien).
 5. **Contacto**: phone +51 943 510 954, website multimaqperu.com, email
    ventas@multimaqperu.com.
 6. **Horario**: Lunes–Viernes 08:00–17:00. (¿Sábado? — decisión pendiente con el
